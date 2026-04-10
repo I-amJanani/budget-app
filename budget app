@@ -1,0 +1,17 @@
+expenses = []
+
+while True:
+    user_input = input("Enter expense (or type 'done'): ")
+
+    if user_input.lower() == "done":
+        break
+
+    try:
+        amount = int(user_input)
+        expenses.append(amount)
+    except:
+        print("Invalid input, enter a number")
+
+total = sum(expenses)
+
+print("Total Expense:", total)
